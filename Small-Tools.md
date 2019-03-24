@@ -19,4 +19,15 @@
 
 ***
 ### 4、[element](https://github.com/leeyoshinari/Small_Tool/tree/master/element)
-&emsp;&emsp;
+&emsp;&emsp;对selenium进行封装，以判断网页元素是否加载完成，避免做不必要的等待。
+
+***
+### 5、[crawl-ip](https://github.com/leeyoshinari/Small_Tool/tree/master/crawl-ip)
+&emsp;&emsp;爬取西刺免费ip代理网站，获取代理ip。爬取的ip存储在本地MySQL中。
+
+***
+### 6、[CosmoLady](https://github.com/leeyoshinari/Small_Tool/tree/master/CosmoLady)
+&emsp;&emsp;爬取京东都市丽人自营店中文胸tab页中所有文胸的评论，并简单分析爬取结果。
+
+***
+### 7、[]()
